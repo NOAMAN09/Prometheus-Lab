@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local runtime output
+openviking.log
+hermes-prometheus-doctor/last_report.md
+prometheus-forge/.forge-temp/
+prometheus-forge/results.tsv
